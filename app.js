@@ -19,7 +19,20 @@ buttons.forEach((button) =>
   }),
 );
 
-function showCart() {
+/* function showCart() {
   document.querySelector(".pop").style.display = "flex";
 }
-showCart();
+showCart(); */
+
+function filter(cat) {
+  document.querySelectorAll(".card").forEach((card) => {
+    let cartCat = card.getAttribute("data-cat");
+    if (cartCat === cat || cat === "All") {
+      card.style.display = "";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+
+filter("dairy");
