@@ -24,15 +24,14 @@ buttons.forEach((button) =>
 }
 showCart(); */
 
-/* function filterByCat(category) {
+function filterByCat(category) {
   document.querySelectorAll(".card").forEach((card) => {
     let cardCat = card.getAttribute("data-category");
-    if (cardCat === category || category === "all") {
+    if (category === cardCat || category === "all") {
       card.style.display = "";
     } else {
       card.style.display = "none";
     }
   });
 }
-filterByCat("cake");
- */
+filterByCat("all");
