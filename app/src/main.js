@@ -1,11 +1,12 @@
 import "./style.css";
 import "@fortawesome/fontawesome-free/css/all.min.css";
-/* const song = document.querySelector("audio");
-document.querySelector("button").addEventListener("click", function () {
+/* document.querySelector("button").addEventListener("click", function () {
+  let song = document.querySelector("audio");
   song.play();
-}); */
+});
+ */
 document.querySelector("form").addEventListener("submit", function (event) {
-  //prevents page reload on submit aka the default behavior
+  //prevent default stops page reload on submit
   event.preventDefault();
   let x = document.querySelector("#name");
   console.log(x.value);
