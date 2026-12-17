@@ -5,10 +5,13 @@ import "@fortawesome/fontawesome-free/css/all.min.css";
   song.play();
 });
  */
+let song = document.querySelector("audio");
 document.querySelector("form").addEventListener("submit", function (event) {
   //prevent default stops page reload on submit
   event.preventDefault();
   let x = document.querySelector("#name");
-  console.log(x.value);
-  x.value = "";
+  let songFile = x.files[0];
+  let songURL = URL.createObjectURL(songFile);
+  console.log(songURL);
+  song.src = songURL;
 });
