@@ -9,9 +9,8 @@ let song = document.querySelector("audio");
 document.querySelector("form").addEventListener("submit", function (event) {
   //prevent default stops page reload on submit
   event.preventDefault();
-  //let x = document.querySelector("#name");
-  let songFile = document.querySelector("#name").files[0];
-  let songURL = URL.createObjectURL(songFile);
-  console.log(songURL);
-  song.src = songURL;
+  let audioFile = document.querySelector("#name");
+  let audioLink = URL.createObjectURL(audioFile.files[0]);
+  console.log(audioLink);
+  song.src = audioLink;
 });
