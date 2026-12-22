@@ -305,6 +305,9 @@ code {
   background-color: red;
   transform: scale(1.1);
 }
+.sun-btn {
+  color: red;
+}
 .sun-btn:hover {
   background-color: yellow;
   transform: scale(1.1);
